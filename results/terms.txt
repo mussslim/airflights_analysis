@@ -1,0 +1,492 @@
+150
+150 cm
+60
+60 cm
+affected
+air
+air currents
+alpine
+altitude
+altitude rainy
+ameliorated
+ameliorated northeast
+annual
+annual rainfall
+antarctic
+april
+april dry
+april november
+april october
+april rainy
+arctic
+arctic north
+areas
+arid
+arid desert
+arid mild
+arid semiarid
+atlantic
+atlantic current
+august
+autumns
+autumns relatively
+average
+average annual
+average rainfall
+averages
+basin
+belt
+black
+black sea
+celsius
+central
+clear
+climate
+climate ameliorated
+cloudy
+cloudy cold
+cloudy humid
+cloudy rainy
+cloudy summers
+cloudy wet
+cloudy winters
+cm
+cm year
+coast
+coast cooler
+coast hot
+coast semiarid
+coast temperate
+cold
+cold cloudy
+cold dry
+cold offshore
+cold temperate
+cold wet
+cold winters
+colder
+common
+comparatively
+considerable
+continental
+continental climate
+continental cold
+continental hot
+continental mediterranean
+cool
+cool black
+cool cloudy
+cool cold
+cool dry
+cool summers
+cool winters
+cooler
+cooler highlands
+cooler wetter
+country
+current
+current mild
+currents
+currents produce
+daily
+daily seasonal
+damp
+days
+days cool
+days overcast
+december
+december april
+december february
+december march
+december northeasterly
+degrees
+degrees celsius
+desert
+desert hot
+desert north
+desert rain
+desert rainy
+dew
+distinct
+distributed
+drier
+dry
+dry desert
+dry dusty
+dry north
+dry november
+dry season
+dry seasons
+dry summers
+dry winters
+dusty
+early
+east
+easterly
+easterly trade
+eastern
+elevation
+equator
+equatorial
+erratic
+especially
+experience
+extensive
+extreme
+extremes
+far
+far north
+february
+february june
+fog
+fog heavy
+freezing
+frequent
+frequent showers
+frequent snow
+frigid
+gales
+generally
+generally hot
+great
+half
+half days
+harmattan
+harmattan winds
+harsh
+heaviest
+heavy
+heavy dew
+heavy snowfall
+high
+high humidity
+high plateau
+higher
+highlands
+hot
+hot dry
+hot humid
+hot rainy
+hot south
+hot summers
+hot wet
+humid
+humid cloudy
+humid dry
+humid moderate
+humid moderated
+humid monsoonal
+humid overcast
+humid rainy
+humid south
+humid summer
+humid summers
+humid wet
+humid winters
+humidity
+humidity moderated
+hurricane
+hurricane season
+influenced
+inland
+inter
+interior
+islands
+january
+january february
+july
+july november
+june
+june august
+june november
+june october
+june rainy
+june september
+latitude
+little
+little seasonal
+long
+low
+low humidity
+lowlands
+lowlands cooler
+march
+march hot
+march june
+marine
+marine climate
+marine cool
+marine hot
+marine mild
+marine moderated
+marine rainy
+maritime
+maritime little
+maritime wet
+mediterranean
+mediterranean alpine
+mediterranean climate
+mediterranean mild
+mid
+mid latitude
+mild
+mild cool
+mild hot
+mild little
+mild pleasant
+mild rainy
+mild summers
+mild temperatures
+mild wet
+mild windy
+mild winters
+moderate
+moderate highlands
+moderate temperatures
+moderate winters
+moderated
+moderated northeast
+moderated southeast
+moderated trade
+moderately
+modified
+modified north
+modified southeast
+monsoon
+monsoon december
+monsoon june
+monsoon november
+monsoon october
+monsoonal
+monsoonal type
+monsoons
+mountains
+nights
+north
+north atlantic
+north hot
+northeast
+northeast monsoon
+northeast trade
+northeasterly
+northeasterly harmattan
+northern
+northwest
+northwest monsoon
+november
+november april
+november cooler
+november dry
+november february
+november january
+november march
+november southwesterly
+occasional
+occasional showers
+occasionally
+oceanic
+october
+october dry
+october march
+offshore
+offshore air
+overcast
+partly
+partly cloudy
+persistent
+persistent high
+plains
+plateau
+pleasant
+pleasant winters
+polar
+potentially
+potentially subarctic
+precipitation
+produce
+produce fog
+rain
+rain rare
+rainfall
+rainfall 150
+rainfall 60
+rainy
+rainy dry
+rainy humid
+rainy monsoon
+rainy season
+rainy seasons
+rainy winters
+ranges
+rare
+rare cold
+region
+regional
+relatively
+relatively cold
+relatively dry
+results
+river
+round
+saint
+sea
+sea coast
+season
+season april
+season december
+season january
+season july
+season june
+season november
+season october
+season september
+season stretches
+seasonal
+seasonal temperature
+seasons
+seasons february
+semi
+semi arid
+semiarid
+semiarid far
+semiarid north
+semiarid subtropical
+september
+september november
+severe
+severe winters
+short
+short cool
+showers
+slight
+slight seasonal
+snow
+snowfall
+snowfall hot
+snows
+snowy
+south
+south semiarid
+south subarctic
+southeast
+southeast monsoon
+southeast trade
+southern
+southwest
+southwest monsoon
+southwesterly
+southwesterly winds
+spring
+steppe
+stretches
+stretches july
+strong
+subarctic
+subarctic north
+subtropical
+subtropical mild
+summer
+summers
+summers autumns
+summers coast
+summers cold
+summers frequent
+summers interior
+summers mild
+summers occasional
+summers rainy
+sunny
+sunny summers
+temperate
+temperate cold
+temperate continental
+temperate cool
+temperate hot
+temperate marine
+temperate mild
+temperate moderated
+temperate north
+temperate potentially
+temperate rainfall
+temperate south
+temperature
+temperature variation
+temperatures
+tempered
+thunderstorms
+time
+torrid
+trade
+trade winds
+transitional
+tropical
+tropical coast
+tropical generally
+tropical hot
+tropical little
+tropical marine
+tropical maritime
+tropical moderated
+tropical modified
+tropical monsoon
+tropical rainy
+tropical south
+tropical subtropical
+tropical tempered
+type
+type rainy
+typhoon
+typhoon belt
+valleys
+variation
+variation rainy
+varies
+varies altitude
+varies tropical
+vary
+vary cool
+warm
+warm cloudy
+warm dry
+warm rainy
+warm summers
+warm sunny
+warmer
+weather
+west
+west coast
+west north
+westerly
+westerly winds
+western
+wet
+wet cloudy
+wet moderate
+wet season
+wet summers
+wet winters
+wetter
+wind
+winds
+winds dry
+winds rainy
+winds results
+winds warm
+windy
+windy winters
+winter
+winters
+winters cool
+winters dry
+winters frequent
+winters heavy
+winters hot
+winters mild
+winters north
+winters semiarid
+winters summers
+winters vary
+winters warm
+year
+year round
+zone
